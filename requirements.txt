@@ -6,3 +6,4 @@ matplotlib==3.11.2
 Pillow==12.3.0
 opencv-python-headless==5.0.0.93
 reportlab
+plotly
