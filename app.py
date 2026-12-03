@@ -26,59 +26,63 @@ if "prediction_history" not in st.session_state:
 st.markdown("""
 <style>
 .stApp {
-    background: #f2f7fb;
-    color: #18344b;
+    background: linear-gradient(135deg, #0B1020 0%, #151B35 50%, #202044 100%);
+    color: #F4F1FF;
 }
 .block-container {
-    max-width: 1150px;
+    max-width: 1200px;
     padding-top: 2rem;
 }
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #11152B, #201C3D);
+}
 .hero {
-    background: linear-gradient(120deg, #123b5d, #087e8b);
-    padding: 32px 20px;
-    border-radius: 18px;
+    background: linear-gradient(120deg, #171D3B, #34265C);
+    padding: 36px 24px;
+    border-radius: 20px;
     text-align: center;
     color: white;
     margin-bottom: 28px;
+    border: 1px solid #514477;
 }
 .hero h1 {
-    color: white;
-    font-size: 34px;
+    color: #FFFFFF;
+    font-size: 36px;
 }
 .hero p {
-    color: #e4f7f8;
+    color: #D8D0F5;
     font-size: 17px;
 }
 .section {
-    background: white;
+    background: rgba(35, 39, 72, 0.85);
     padding: 22px;
-    border-radius: 14px;
-    border: 1px solid #dce7ef;
+    border-radius: 16px;
+    border: 1px solid #514477;
     margin-bottom: 18px;
+    color: #F4F1FF;
 }
 .stButton > button {
-    background: #087e8b;
+    background: linear-gradient(90deg, #6850A5, #087E8B);
     color: white;
-    border-radius: 9px;
+    border-radius: 10px;
     border: none;
     min-height: 44px;
     font-weight: bold;
 }
 .stButton > button:hover {
-    background: #066873;
+    background: #8065C5;
     color: white;
 }
 .footer {
     text-align: center;
-    color: #63798b;
+    color: #B9A5FF;
     padding: 24px 0 8px;
-    border-top: 1px solid #dce7ef;
+    border-top: 1px solid #514477;
     margin-top: 35px;
     font-size: 13px;
 }
 </style>
 """, unsafe_allow_html=True)
-
 # ---------------- HEADER ----------------
 st.markdown("""
 <div class="hero">
